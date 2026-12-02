@@ -119,6 +119,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [RPG THING](https://web.fluxer.app/oauth2/authorize?client_id=1560750128443174912&scope=bot&permissions=330816) - Chat RPG with hunting, fishing, farming, secret crafting recipes, bosses and duels.
 - [misery](https://misery.app) - All-in-one Fluxer bot with Antinuke, Moderation, Levels, Music, Last.FM, Giveaways and a web dashboard.
 - [compiler](https://fluxerlist.com/bots/compiler) - Compile and run code snippets in your chat in over 20+ languages.
+- [Text To Scream](https://git.gay/lucas/ttscream) - TTS bot for fluxer, speak without speaking!!
 
 ## Tools
 
@@ -135,7 +136,6 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Scratch For Fluxer](https://scratch.fluxer.my) - Drag blocks like you would in Scratch, read the real Python they write, then run your bot. Made for people learning the Fluxer bot API with fluxer.py.
 - [Fluxer Forge](https://github.com/KorryKatti/fluxer-forge) - Self-hosted bot builder for Fluxer: configure modules in the browser and download a ready-to-run Go binary.
 - [Botcarver](https://botcarver.com) - Write your Fluxer bot in small scripts. Free, no ads, runs your bot on fluxer.host
-- [Text To Scream](https://git.gay/lucas/ttscream) - TTS bot for fluxer, speak without speaking!!
 
 ## Clients
 
