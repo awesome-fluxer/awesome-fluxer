@@ -32,6 +32,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
   - [Listing Sites](#listing-sites)
   - [Self Hosting](#self-hosting)
     - [Self Hosting Guides](#self-hosting-guides)
+    - [Self Hosting Tools](#self-hosting-tools)
   - [Development Resources](#development-resources)
 
 ---
@@ -175,6 +176,10 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 ### Self Hosting Guides
 
 - [Fluxer Pangolin](https://github.com/bizojs/fluxer-selfhost-pangolin) - Set up your Fluxer selfhost using Pangolin and Newt
+
+### Self Hosting Tools
+
+- [Fluxer for Unraid](https://github.com/mvandenbulcke/fluxer-unraid) - Unofficial beta Unraid 7 plugin that installs and manages a self-hosted Fluxer instance, with guided upgrades, backups and restore
 
 ## Development Resources
 
