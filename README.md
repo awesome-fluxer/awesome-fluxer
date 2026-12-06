@@ -53,6 +53,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Fluxer.JS](https://fluxer.js.org/) - SDK for building bots on Fluxer
 - [Fluxer.ts](https://github.com/zeroxs/fluxer.ts) - TypeScript-first library for building Fluxer bots, with types generated from the OpenAPI spec
 - [Talos](https://github.com/tinsever/talos) - TypeScript-first SDK for Fluxer bots, REST, gateway, and voice, with no runtime dependencies
+- [Fluxerly.js](https://fluxerly.neontechspace.com/) - Fluxer-native bot SDK for JavaScript, TypeScript, and Effect with typed Result errors, command routing, in-memory testing, sharding, and a CLI
 
 ### Go
 
@@ -60,6 +61,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Lightning](https://williamhorning.dev/lightning/framework/) - Cross-platform bot library supporting Fluxer, in addition to Discord, Spacebar, Stoat, Telegram, Matrix, and more
 - [Flo](https://github.com/fluxer-flo/flo) - Cute Go library for making Fluxer bots/self-bots aiming to be simple in implementation and usage
 - [Gofluxer](https://github.com/go-fluxer/gofluxer) - API wrapper for making fluxer.app bots with.
+- [fluxer-go](https://github.com/invaliduser231/fluxer-go) - REST client, gateway, typed events, state cache and voice over LiveKit, with a fake server for tests
 
 ### Rust
 
@@ -94,6 +96,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 
 - [Fluxy](https://docs.fluxy.gay/) - Everything you need to run a safe, well-organized Fluxer server
 - [Bloo](https://bloo-bot.xyz/) - Powerful, bubbly Fluxer bot packed with moderation, XP ranking, webhooks, tickets, and so much more
+- [Cakey Bot](https://cakey.bot) - Feature-rich multiple purpose bot. Localized across 12+ languages and includes major features like tickets, auto mod, leveling/xp, economy and more.
 - [Nevi](https://nevi.nev.so/) - Powerful, feature-rich Fluxer bot built for communities that demand more
 - [Fishing Bucket](https://github.com/HellishBro/FishingBucket) - Fluxer bot that proxies messages as different users
 - [Fluxer.Red](https://github.com/Red-Fluxer-Patches/Red-DiscordBot) - Multi-function Discord bot patched to work with Fluxer (COMPLETELY UNSUPPORTED)
@@ -117,6 +120,8 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [RPG THING](https://web.fluxer.app/oauth2/authorize?client_id=1560750128443174912&scope=bot&permissions=330816) - Chat RPG with hunting, fishing, farming, secret crafting recipes, bosses and duels.
 - [misery](https://misery.app) - All-in-one Fluxer bot with Antinuke, Moderation, Levels, Music, Last.FM, Giveaways and a web dashboard.
 - [Maxwell](https://maxwellbot.app) - Moderation, AutoMod, security checks, logs, backups, tickets, levels and welcome cards, set up from a web dashboard. Open source and self-hostable
+- [compiler](https://fluxerlist.com/bots/compiler) - Compile and run code snippets in your chat in over 20+ languages.
+- [Text To Scream](https://git.gay/lucas/ttscream) - TTS bot for fluxer, speak without speaking!!
 
 ## Tools
 
@@ -132,6 +137,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Fluxer-Spotify](https://github.com/KetaLP-hub/Fluxer-Spotify) - Shows your Spotify now-playing, playlist, top artist and listening time as a rotating Fluxer status; Windows exe that runs hidden in the background.
 - [Scratch For Fluxer](https://scratch.fluxer.my) - Drag blocks like you would in Scratch, read the real Python they write, then run your bot. Made for people learning the Fluxer bot API with fluxer.py.
 - [Fluxer Forge](https://github.com/KorryKatti/fluxer-forge) - Self-hosted bot builder for Fluxer: configure modules in the browser and download a ready-to-run Go binary.
+- [Botcarver](https://botcarver.com) - Write your Fluxer bot in small scripts. Free, no ads, runs your bot on fluxer.host
 
 ## Clients
 
