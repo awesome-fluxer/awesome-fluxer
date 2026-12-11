@@ -123,6 +123,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Maxwell](https://maxwellbot.app) - Moderation, AutoMod, security checks, logs, backups, tickets, levels and welcome cards, set up from a web dashboard. Open source and self-hostable
 - [compiler](https://fluxerlist.com/bots/compiler) - Compile and run code snippets in your chat in over 20+ languages.
 - [Text To Scream](https://git.gay/lucas/ttscream) - TTS bot for fluxer, speak without speaking!!
+- [cofibre](https://fluxdash-khaki.vercel.app) - All-in-one bot with moderation, automod, logs, levels with rank cards, economy, tickets, giveaways and music, configured from a web dashboard
 
 ## Tools
 
