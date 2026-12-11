@@ -123,6 +123,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Maxwell](https://maxwellbot.app) - Moderation, AutoMod, security checks, logs, backups, tickets, levels and welcome cards, set up from a web dashboard. Open source and self-hostable
 - [compiler](https://fluxerlist.com/bots/compiler) - Compile and run code snippets in your chat in over 20+ languages.
 - [Text To Scream](https://git.gay/lucas/ttscream) - TTS bot for fluxer, speak without speaking!!
+- [flavibot](https://fluxer.com/oauth2/authorize?client_id=1475606383979176481&scope=bot&permissions=3263488) WIP port of discord music bot to fluxer
 
 ## Tools
 
