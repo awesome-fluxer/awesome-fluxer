@@ -164,6 +164,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Bifröst](https://github.com/KartoffelChipss/bifrost) - Discord-Fluxer-Bridge
 - [Bolt](https://williamhorn.ing/bolt) - Bridge supporting Discord, Spacebar, Stoat, Telegram, Matrix, and more
 - [Orax](https://oraxbot.com) - Cross-server and cross-platform chat bridge that syncs messages between Discord and Fluxer
+- [ZiBO](https://zibobot.com) - Multilingual Discord / Fluxer bridge and community ecosystem featuring private & global Inter-Chat networks, transient in-memory relay, and a synced virtual economy
 
 ## Hosting
 
