@@ -48,6 +48,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 
 - [Fluxify](https://github.com/Eschryn/Fluxify) - .NET library for Fluxer
 - [Fluxer.NET](https://fluxer.net/) - .NET library for building bots and applications on the Fluxer platform
+- [JJConsulting.Fluxer.Client](https://github.com/JJConsulting/Fluxer#1-net-client) - .NET client for the Fluxer identity and Admin REST APIs
 
 ### JavaScript
 
@@ -141,6 +142,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Fluxer Forge](https://github.com/KorryKatti/fluxer-forge) - Self-hosted bot builder for Fluxer: configure modules in the browser and download a ready-to-run Go binary.
 - [Botcarver](https://botcarver.com) - Write your Fluxer bot in small scripts. Free, no ads, runs your bot on fluxer.host
 - [Nameplate](https://github.com/korrykatti/nameplate) - Simple REST API for exposing live Fluxer guild presence as JSON.
+- [JJConsulting.Fluxer.Mcp](https://github.com/JJConsulting/Fluxer#2-mcp-server) - Self-hosted MCP server that gives AI assistants read-only access to your Fluxer DMs and guild channels
 
 ## Clients
 
