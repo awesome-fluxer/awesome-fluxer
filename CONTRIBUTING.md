@@ -20,6 +20,7 @@ This is adapted from [awesome-selfhosted](https://github.com/awesome-selfhosted/
 ### Other guidelines
 
 In addition to guidelines listed in the [Pull Request template](.github/PULL_REQUEST_TEMPLATE.md), these general rules help keep the list consistent:
+- Submit one item per pull request. This eases reviewing and speeds up inclusion.
 - Ensure your entry follows the same pattern as other entries: `[Project Name](Project URL) - Project Description`.
 - Prefer shorter forms for descriptions - for example, `Minimalist text adventure game` would be preferred to `A minimalist text adventure game` or `$PROJECT is a minimalist text adventure game`).
 - If the the project has no documentation in English, please add `(documentation in $LANGUAGE)` at the end of the description.
