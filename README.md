@@ -151,6 +151,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Donacord](https://github.io/doacord/donacord) - Highly feature rich Fluxer/Discord TUI client (Fluxer support through official [Donaflux](https://github.com/donacord/donaflux) extension) 
 - [fluxer-tui](https://github.com/AIVirtuoso/fluxer-tui) - TUI client for Fluxer
 - [Fluxtop](https://github.com/Patrosi73/Fluxtop) - A modified Discord alternate client (Vesktop) that connects to Fluxer APIs
+- [Avia Client](https://github.com/AvaLilac/fluxer) - A modified Fluxer alternate client that adds Plugin support to the client
 
 ## Client Modifications
 
