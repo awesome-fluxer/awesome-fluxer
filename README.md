@@ -124,6 +124,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [compiler](https://fluxerlist.com/bots/compiler) - Compile and run code snippets in your chat in over 20+ languages.
 - [Text To Scream](https://git.gay/lucas/ttscream) - TTS bot for fluxer, speak without speaking!!
 - [cofibre](https://fluxdash-khaki.vercel.app) - All-in-one bot with moderation, automod, logs, levels with rank cards, economy, tickets, giveaways and music, configured from a web dashboard
+- [Diwan](https://fluxer.diwanbot.com/) - All-in-one bot for moderation, anti-raid, tickets, welcome cards, levels, giveaways and a shared economy, set up from a web dashboard in 15 languages including Arabic
 
 ## Tools
 
