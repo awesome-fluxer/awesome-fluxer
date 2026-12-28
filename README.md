@@ -21,7 +21,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
     - [Java](#java)
     - [Zig](#zig)
     - [Ruby](#ruby)
-    - [C++](#c++)
+    - [C++](#c-1)
   - [Bots](#bots)
   - [Tools](#tools)
   - [Clients](#clients)
