@@ -176,6 +176,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 ## Hosting
 
 - [fluxer.host](https://fluxer.host) - Free US/EU Hosting for Fluxer bots, bridges, and community tools.
+- [PlayNHost](https://playnhost.com/fluxer-bot-hosting/) - Paid always-on hosting for fluxer.js and Python Fluxer bots, from US$1.99 a month.
 
 ## Listing Sites
 - [The Fluxer Directory](https://fluxer.directory) - A hub for users to discover community-hosted fluxer instances and list their own
