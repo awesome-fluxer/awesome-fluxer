@@ -124,7 +124,7 @@ See [CONTRIBUTING.md](https://github.com/awesome-fluxer/awesome-fluxer/blob/main
 - [Maxwell](https://maxwellbot.app) - Moderation, AutoMod, security checks, logs, backups, tickets, levels and welcome cards, set up from a web dashboard. Open source and self-hostable
 - [compiler](https://fluxerlist.com/bots/compiler) - Compile and run code snippets in your chat in over 20+ languages.
 - [Text To Scream](https://git.gay/lucas/ttscream) - TTS bot for fluxer, speak without speaking!!
-- [cofibre](https://fluxdash-khaki.vercel.app) - All-in-one bot with moderation, automod, logs, levels with rank cards, economy, tickets, giveaways and music, configured from a web dashboard
+- [cofibre](https://fluxdash-khaki.vercel.app) - All-in-one bot that copies your Discord server's channels, roles and permissions from a template link, with music, voice rooms, moderation, tickets and levels
 - [Diwan](https://fluxer.diwanbot.com/) - All-in-one bot for moderation, anti-raid, tickets, welcome cards, levels, giveaways and a shared economy, set up from a web dashboard in 15 languages including Arabic
 - [Pay Respects](https://canary.fluxer.com/oauth2/authorize?client_id=1554327395245236224&scope=bot&permissions=68608) - A bot that allows you to have many ways to press F to Pay Respects!
 - [NeonFlux](https://neonflux.neontechspace.com/) - Open-source bot you host yourself, with moderation, tickets, roles, welcome messages, levels, events, full dashboard support, and more
